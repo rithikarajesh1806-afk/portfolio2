@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+  <img src="https://i.pravatar.cc/150" alt="Profile Photo">
+    <h1>Your Name</h1>
+    <p>Frontend Developer | HTML | CSS | Learning JS</p>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- DARK MODE BUTTON -->
+    <button onclick="toggleDark()" class="dark-btn">🌙 Dark Mode</button>
+  </nav>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- ABOUT -->
+    <section>
+      <h2>About Me</h2>
+      <p>I am a student learning web development and building responsive websites using HTML, CSS and JavaScript.</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h2>My Projects</h2>
+
+      <div class="projects">
+
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>Responsive personal portfolio using HTML & CSS.</p>
+        </div>
+
+        <div class="card">
+          <h3>Landing Page</h3>
+          <p>Modern landing page design with Flexbox.</p>
+        </div>
+
+        <div class="card">
+          <h3>UI Practice</h3>
+          <p>Recreated layouts using Grid and Flexbox.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section>
+      <h2>Contact</h2>
+      <p>Email: yourname@gmail.com</p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 My Portfolio</p>
+  </footer>
+
+  <!-- JS (IMPORTANT: before closing body) -->
+  <script>
+    function toggleDark() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+
+</body>
+</html>
